@@ -1,0 +1,5 @@
+.DS_Store
+
+receptor_tee
+transmissor_tee
+*.o
